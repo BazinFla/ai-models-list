@@ -22,11 +22,11 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 7900000,
+  "pulls_count": 8000000,
   "tags_count": 13,
-  "updated_at": "Nov 8, 2026 12:42 AM UTC",
-  "updated_full_date": "Nov 8, 2026 12:42 AM UTC",
-  "updated_date_key": 202611080042,
+  "updated_at": "Dec 2, 2026 8:33 PM UTC",
+  "updated_full_date": "Dec 2, 2026 8:33 PM UTC",
+  "updated_date_key": 202612022033,
   "is_cloud": false,
   "default_tag": "qwen3.8:latest",
   "variants": [
@@ -68,8 +68,8 @@
       "context_length": 262144,
       "context_formatted": "256K",
       "input_type": "Image",
-      "digest": "34a4a4b5084f",
-      "updated_at": "1 month ago",
+      "digest": "101561134c01",
+      "updated_at": "10 hours ago",
       "is_cloud": false
     },
     {
