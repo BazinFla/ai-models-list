@@ -1,0 +1,49 @@
+{
+  "id": "ergo",
+  "name": "ergo",
+  "source": "ollama_library",
+  "is_official": true,
+  "namespace": "library",
+  "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+  "category": "Reasoning",
+  "page_url": "https://ollama.com/library/ergo",
+  "tags_page_url": "https://ollama.com/library/ergo/tags",
+  "badges": [
+    "tools",
+    "thinking",
+    "cloud"
+  ],
+  "capabilities": {
+    "think": true,
+    "vision": false,
+    "audio": false,
+    "tools": true,
+    "code": false,
+    "embedding": false
+  },
+  "pulls_count": 559,
+  "tags_count": 1,
+  "updated_at": "Dec 1, 2026 5:00 PM UTC",
+  "updated_full_date": "Dec 1, 2026 5:00 PM UTC",
+  "updated_date_key": 202612011700,
+  "is_cloud": true,
+  "default_tag": "ergo:cloud",
+  "variants": [
+    {
+      "tag": "ergo:cloud",
+      "name": "cloud",
+      "parameter_size": "",
+      "quantization": "Cloud",
+      "size_bytes": 0,
+      "size_formatted": "High Usage",
+      "context_length": 1048576,
+      "context_formatted": "1M",
+      "input_type": "Text",
+      "digest": "c4f89ed368a1",
+      "updated_at": "2 days ago",
+      "is_cloud": true
+    }
+  ],
+  "is_deprecated": false,
+  "status": "active"
+}
