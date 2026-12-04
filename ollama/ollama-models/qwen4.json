@@ -4,7 +4,7 @@
   "source": "ollama_library",
   "is_official": true,
   "namespace": "library",
-  "description": "Qwen4-35B-A3B is a fast, efficient open model from Alibaba, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+  "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
   "category": "Reasoning",
   "page_url": "https://ollama.com/library/qwen4",
   "tags_page_url": "https://ollama.com/library/qwen4/tags",
@@ -21,7 +21,7 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 11000,
+  "pulls_count": 117700,
   "tags_count": 7,
   "updated_at": "Dec 3, 2026 11:46 PM UTC",
   "updated_full_date": "Dec 3, 2026 11:46 PM UTC",
@@ -40,7 +40,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "459a8d86cc84",
-      "updated_at": "8 hours ago",
+      "updated_at": "21 hours ago",
       "is_cloud": false
     },
     {
@@ -54,7 +54,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "459a8d86cc84",
-      "updated_at": "8 hours ago",
+      "updated_at": "21 hours ago",
       "is_cloud": false
     },
     {
@@ -68,7 +68,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "2590105c1e3f",
-      "updated_at": "8 hours ago",
+      "updated_at": "21 hours ago",
       "is_cloud": false
     },
     {
@@ -82,7 +82,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "bf3b630c1161",
-      "updated_at": "8 hours ago",
+      "updated_at": "21 hours ago",
       "is_cloud": false
     },
     {
@@ -96,7 +96,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "4e15af4fac86",
-      "updated_at": "8 hours ago",
+      "updated_at": "21 hours ago",
       "is_cloud": false
     },
     {
