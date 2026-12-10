@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "scraped_at": "2026-12-09 20:01:48 UTC",
+  "scraped_at": "2026-12-10 13:14:14 UTC",
   "total_models": 278,
   "total_active_models": 278,
   "total_deprecated_models": 4,
@@ -1370,7 +1370,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 100500000,
+      "pulls_count": 100600000,
       "tags_count": 3,
       "updated_at": "Feb 21, 2024 5:26 PM UTC",
       "updated_full_date": "Feb 21, 2024 5:26 PM UTC",
@@ -1987,7 +1987,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 89300000,
+      "pulls_count": 89400000,
       "tags_count": 63,
       "updated_at": "Sep 25, 2024 9:09 PM UTC",
       "updated_full_date": "Sep 25, 2024 9:09 PM UTC",
@@ -2915,7 +2915,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 49500000,
+      "pulls_count": 49600000,
       "tags_count": 133,
       "updated_at": "Sep 19, 2024 4:42 PM UTC",
       "updated_full_date": "Sep 19, 2024 4:42 PM UTC",
@@ -4825,7 +4825,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 46300000,
+      "pulls_count": 46400000,
       "tags_count": 58,
       "updated_at": "Oct 10, 2025 8:18 PM UTC",
       "updated_full_date": "Oct 10, 2025 8:18 PM UTC",
@@ -9463,7 +9463,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 29000000,
+      "pulls_count": 29100000,
       "tags_count": 72,
       "updated_at": "Oct 13, 2026 5:35 PM UTC",
       "updated_full_date": "Oct 13, 2026 5:35 PM UTC",
@@ -17321,7 +17321,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 8700000,
+      "pulls_count": 8800000,
       "tags_count": 199,
       "updated_at": "Jul 18, 2024 5:31 PM UTC",
       "updated_full_date": "Jul 18, 2024 5:31 PM UTC",
@@ -20149,7 +20149,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 8700000,
+      "pulls_count": 8800000,
       "tags_count": 13,
       "updated_at": "Dec 2, 2026 8:33 PM UTC",
       "updated_full_date": "Dec 2, 2026 8:33 PM UTC",
@@ -20196,7 +20196,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "101561134c01",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -42484,7 +42484,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 3000000,
+      "pulls_count": 3100000,
       "tags_count": 13,
       "updated_at": "Jan 16, 2026 8:57 PM UTC",
       "updated_full_date": "Jan 16, 2026 8:57 PM UTC",
@@ -51228,7 +51228,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 2000000,
+      "pulls_count": 2100000,
       "tags_count": 70,
       "updated_at": "Dec 20, 2024 2:11 AM UTC",
       "updated_full_date": "Dec 20, 2024 2:11 AM UTC",
@@ -60885,252 +60885,6 @@
       "family": ""
     },
     {
-      "id": "dolphin-phi",
-      "name": "dolphin-phi",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
-      "category": "General LLM",
-      "page_url": "https://ollama.com/library/dolphin-phi",
-      "tags_page_url": "https://ollama.com/library/dolphin-phi/tags",
-      "badges": [
-        "2.7b"
-      ],
-      "capabilities": {
-        "think": false,
-        "vision": false,
-        "audio": false,
-        "tools": false,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 1700000,
-      "tags_count": 15,
-      "updated_at": "Dec 24, 2023 4:37 PM UTC",
-      "updated_full_date": "Dec 24, 2023 4:37 PM UTC",
-      "updated_date_key": 202312241637,
-      "is_cloud": false,
-      "default_tag": "dolphin-phi:latest",
-      "variants": [
-        {
-          "tag": "dolphin-phi:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "c5761fc77240",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b",
-          "name": "2.7b",
-          "parameter_size": "2.7B",
-          "quantization": "Default",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "c5761fc77240",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6",
-          "name": "2.7b-v2.6",
-          "parameter_size": "2.7B",
-          "quantization": "Default",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "c5761fc77240",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q2_K",
-          "name": "2.7b-v2.6-q2_K",
-          "parameter_size": "2.7B",
-          "quantization": "Q2_K",
-          "size_bytes": 1288490188,
-          "size_formatted": "1.2GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "7f54cec626b6",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q3_K_S",
-          "name": "2.7b-v2.6-q3_K_S",
-          "parameter_size": "2.7B",
-          "quantization": "Q3_K_S",
-          "size_bytes": 1395864371,
-          "size_formatted": "1.3GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "5c03deb374c8",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q3_K_M",
-          "name": "2.7b-v2.6-q3_K_M",
-          "parameter_size": "2.7B",
-          "quantization": "Q3_K_M",
-          "size_bytes": 1610612736,
-          "size_formatted": "1.5GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "5e99163c66d3",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q3_K_L",
-          "name": "2.7b-v2.6-q3_K_L",
-          "parameter_size": "2.7B",
-          "quantization": "Q3_K_L",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "60c080a5bd9a",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q4_0",
-          "name": "2.7b-v2.6-q4_0",
-          "parameter_size": "2.7B",
-          "quantization": "Q4_0",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "c5761fc77240",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q4_K_S",
-          "name": "2.7b-v2.6-q4_K_S",
-          "parameter_size": "2.7B",
-          "quantization": "Q4_K_S",
-          "size_bytes": 1717986918,
-          "size_formatted": "1.6GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "9ce1a8be68f2",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q4_K_M",
-          "name": "2.7b-v2.6-q4_K_M",
-          "parameter_size": "2.7B",
-          "quantization": "Q4_K_M",
-          "size_bytes": 1932735283,
-          "size_formatted": "1.8GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "cff9506fc46b",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q5_0",
-          "name": "2.7b-v2.6-q5_0",
-          "parameter_size": "2.7B",
-          "quantization": "Q5_0",
-          "size_bytes": 2040109465,
-          "size_formatted": "1.9GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "7346eb8f523d",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q5_K_S",
-          "name": "2.7b-v2.6-q5_K_S",
-          "parameter_size": "2.7B",
-          "quantization": "Q5_K_S",
-          "size_bytes": 2040109465,
-          "size_formatted": "1.9GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "3284ea06df25",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q5_K_M",
-          "name": "2.7b-v2.6-q5_K_M",
-          "parameter_size": "2.7B",
-          "quantization": "Q5_K_M",
-          "size_bytes": 2254857830,
-          "size_formatted": "2.1GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "175d2f641dea",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q6_K",
-          "name": "2.7b-v2.6-q6_K",
-          "parameter_size": "2.7B",
-          "quantization": "Q6_K",
-          "size_bytes": 2469606195,
-          "size_formatted": "2.3GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "4a7162481650",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "dolphin-phi:2.7b-v2.6-q8_0",
-          "name": "2.7b-v2.6-q8_0",
-          "parameter_size": "2.7B",
-          "quantization": "Q8_0",
-          "size_bytes": 3221225472,
-          "size_formatted": "3.0GB",
-          "context_length": 2048,
-          "context_formatted": "2K",
-          "input_type": "Text",
-          "digest": "b6ba7363045d",
-          "updated_at": "2 years ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active",
-      "creator": "",
-      "publisher": "",
-      "family": ""
-    },
-    {
       "id": "granite4",
       "name": "granite4",
       "source": "ollama_library",
@@ -61406,6 +61160,252 @@
       "creator": "IBM",
       "publisher": "IBM Research",
       "family": "granite"
+    },
+    {
+      "id": "dolphin-phi",
+      "name": "dolphin-phi",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "2.7B uncensored Dolphin model by Eric Hartford, based on the Phi language model by Microsoft Research.",
+      "category": "General LLM",
+      "page_url": "https://ollama.com/library/dolphin-phi",
+      "tags_page_url": "https://ollama.com/library/dolphin-phi/tags",
+      "badges": [
+        "2.7b"
+      ],
+      "capabilities": {
+        "think": false,
+        "vision": false,
+        "audio": false,
+        "tools": false,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 1700000,
+      "tags_count": 15,
+      "updated_at": "Dec 24, 2023 4:37 PM UTC",
+      "updated_full_date": "Dec 24, 2023 4:37 PM UTC",
+      "updated_date_key": 202312241637,
+      "is_cloud": false,
+      "default_tag": "dolphin-phi:latest",
+      "variants": [
+        {
+          "tag": "dolphin-phi:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "c5761fc77240",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b",
+          "name": "2.7b",
+          "parameter_size": "2.7B",
+          "quantization": "Default",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "c5761fc77240",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6",
+          "name": "2.7b-v2.6",
+          "parameter_size": "2.7B",
+          "quantization": "Default",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "c5761fc77240",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q2_K",
+          "name": "2.7b-v2.6-q2_K",
+          "parameter_size": "2.7B",
+          "quantization": "Q2_K",
+          "size_bytes": 1288490188,
+          "size_formatted": "1.2GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "7f54cec626b6",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q3_K_S",
+          "name": "2.7b-v2.6-q3_K_S",
+          "parameter_size": "2.7B",
+          "quantization": "Q3_K_S",
+          "size_bytes": 1395864371,
+          "size_formatted": "1.3GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "5c03deb374c8",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q3_K_M",
+          "name": "2.7b-v2.6-q3_K_M",
+          "parameter_size": "2.7B",
+          "quantization": "Q3_K_M",
+          "size_bytes": 1610612736,
+          "size_formatted": "1.5GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "5e99163c66d3",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q3_K_L",
+          "name": "2.7b-v2.6-q3_K_L",
+          "parameter_size": "2.7B",
+          "quantization": "Q3_K_L",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "60c080a5bd9a",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q4_0",
+          "name": "2.7b-v2.6-q4_0",
+          "parameter_size": "2.7B",
+          "quantization": "Q4_0",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "c5761fc77240",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q4_K_S",
+          "name": "2.7b-v2.6-q4_K_S",
+          "parameter_size": "2.7B",
+          "quantization": "Q4_K_S",
+          "size_bytes": 1717986918,
+          "size_formatted": "1.6GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "9ce1a8be68f2",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q4_K_M",
+          "name": "2.7b-v2.6-q4_K_M",
+          "parameter_size": "2.7B",
+          "quantization": "Q4_K_M",
+          "size_bytes": 1932735283,
+          "size_formatted": "1.8GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "cff9506fc46b",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q5_0",
+          "name": "2.7b-v2.6-q5_0",
+          "parameter_size": "2.7B",
+          "quantization": "Q5_0",
+          "size_bytes": 2040109465,
+          "size_formatted": "1.9GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "7346eb8f523d",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q5_K_S",
+          "name": "2.7b-v2.6-q5_K_S",
+          "parameter_size": "2.7B",
+          "quantization": "Q5_K_S",
+          "size_bytes": 2040109465,
+          "size_formatted": "1.9GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "3284ea06df25",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q5_K_M",
+          "name": "2.7b-v2.6-q5_K_M",
+          "parameter_size": "2.7B",
+          "quantization": "Q5_K_M",
+          "size_bytes": 2254857830,
+          "size_formatted": "2.1GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "175d2f641dea",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q6_K",
+          "name": "2.7b-v2.6-q6_K",
+          "parameter_size": "2.7B",
+          "quantization": "Q6_K",
+          "size_bytes": 2469606195,
+          "size_formatted": "2.3GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "4a7162481650",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "dolphin-phi:2.7b-v2.6-q8_0",
+          "name": "2.7b-v2.6-q8_0",
+          "parameter_size": "2.7B",
+          "quantization": "Q8_0",
+          "size_bytes": 3221225472,
+          "size_formatted": "3.0GB",
+          "context_length": 2048,
+          "context_formatted": "2K",
+          "input_type": "Text",
+          "digest": "b6ba7363045d",
+          "updated_at": "2 years ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active",
+      "creator": "",
+      "publisher": "",
+      "family": ""
     },
     {
       "id": "command-r",
@@ -67771,7 +67771,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "c3ed3a6823d9",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67785,7 +67785,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "c895ed448eb0",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67799,7 +67799,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "b1b9aa6f99e5",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67813,7 +67813,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "a3c982459f4b",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67855,7 +67855,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "423d421ad0d5",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67869,7 +67869,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "725af9db4539",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67911,7 +67911,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "b36dd4fb3d5e",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         },
         {
@@ -67925,7 +67925,7 @@
           "context_formatted": "4K",
           "input_type": "Text",
           "digest": "d6b76eec8c4d",
-          "updated_at": "2 years ago",
+          "updated_at": "3 years ago",
           "is_cloud": false
         }
       ],
@@ -93425,7 +93425,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 987200,
+      "pulls_count": 987600,
       "tags_count": 3,
       "updated_at": "Aug 7, 2024 12:05 AM UTC",
       "updated_full_date": "Aug 7, 2024 12:05 AM UTC",
@@ -93505,7 +93505,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 982000,
+      "pulls_count": 983800,
       "tags_count": 11,
       "updated_at": "Oct 16, 2026 10:27 PM UTC",
       "updated_full_date": "Oct 16, 2026 10:27 PM UTC",
@@ -93693,7 +93693,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 981800,
+      "pulls_count": 982200,
       "tags_count": 33,
       "updated_at": "Jan 9, 2024 3:30 AM UTC",
       "updated_full_date": "Jan 9, 2024 3:30 AM UTC",
@@ -94191,7 +94191,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 965000,
+      "pulls_count": 965300,
       "tags_count": 33,
       "updated_at": "Nov 4, 2023 4:20 AM UTC",
       "updated_full_date": "Nov 4, 2023 4:20 AM UTC",
@@ -94689,7 +94689,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 958800,
+      "pulls_count": 959200,
       "tags_count": 32,
       "updated_at": "Jan 17, 2024 7:53 PM UTC",
       "updated_full_date": "Jan 17, 2024 7:53 PM UTC",
@@ -95174,7 +95174,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 958800,
+      "pulls_count": 959100,
       "tags_count": 22,
       "updated_at": "Dec 5, 2023 6:31 PM UTC",
       "updated_full_date": "Dec 5, 2023 6:31 PM UTC",
@@ -95519,7 +95519,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 945900,
+      "pulls_count": 946400,
       "tags_count": 17,
       "updated_at": "Dec 13, 2023 7:04 PM UTC",
       "updated_full_date": "Dec 13, 2023 7:04 PM UTC",
@@ -95773,6 +95773,139 @@
       "family": ""
     },
     {
+      "id": "qwen4",
+      "name": "qwen4",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/qwen4",
+      "tags_page_url": "https://ollama.com/library/qwen4/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 903500,
+      "tags_count": 7,
+      "updated_at": "Dec 3, 2026 11:46 PM UTC",
+      "updated_full_date": "Dec 3, 2026 11:46 PM UTC",
+      "updated_date_key": 202612032346,
+      "is_cloud": false,
+      "default_tag": "qwen4:latest",
+      "variants": [
+        {
+          "tag": "qwen4:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 38654705664,
+          "size_formatted": "36GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "459a8d86cc84",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b",
+          "name": "35b-a3b",
+          "parameter_size": "35B",
+          "quantization": "Default",
+          "size_bytes": 38654705664,
+          "size_formatted": "36GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "459a8d86cc84",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b-q4_K_M",
+          "name": "35b-a3b-q4_K_M",
+          "parameter_size": "35B",
+          "quantization": "Q4_K_M",
+          "size_bytes": 39728447488,
+          "size_formatted": "37GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "2590105c1e3f",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b-bf16",
+          "name": "35b-a3b-bf16",
+          "parameter_size": "35B",
+          "quantization": "F16",
+          "size_bytes": 122406567936,
+          "size_formatted": "114GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "bf3b630c1161",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b-gguf-bf16",
+          "name": "35b-a3b-gguf-bf16",
+          "parameter_size": "35B",
+          "quantization": "F16",
+          "size_bytes": 122406567936,
+          "size_formatted": "114GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "4e15af4fac86",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b-mlx-bf16",
+          "name": "35b-a3b-mlx-bf16",
+          "parameter_size": "35B",
+          "quantization": "F16",
+          "size_bytes": 122406567936,
+          "size_formatted": "114GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "c1783596f440",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "qwen4:35b-a3b-nvfp4",
+          "name": "35b-a3b-nvfp4",
+          "parameter_size": "35B",
+          "quantization": "Default",
+          "size_bytes": 38654705664,
+          "size_formatted": "36GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "3586b16b4539",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "command-r-plus",
       "name": "command-r-plus",
       "source": "ollama_library",
@@ -95794,7 +95927,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 865800,
+      "pulls_count": 866300,
       "tags_count": 21,
       "updated_at": "Aug 31, 2024 7:16 AM UTC",
       "updated_full_date": "Aug 31, 2024 7:16 AM UTC",
@@ -96130,7 +96263,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 850900,
+      "pulls_count": 852000,
       "tags_count": 9,
       "updated_at": "Jun 27, 2026 8:45 PM UTC",
       "updated_full_date": "Jun 27, 2026 8:45 PM UTC",
@@ -96272,139 +96405,6 @@
       "family": ""
     },
     {
-      "id": "qwen4",
-      "name": "qwen4",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/qwen4",
-      "tags_page_url": "https://ollama.com/library/qwen4/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 827900,
-      "tags_count": 7,
-      "updated_at": "Dec 3, 2026 11:46 PM UTC",
-      "updated_full_date": "Dec 3, 2026 11:46 PM UTC",
-      "updated_date_key": 202612032346,
-      "is_cloud": false,
-      "default_tag": "qwen4:latest",
-      "variants": [
-        {
-          "tag": "qwen4:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 38654705664,
-          "size_formatted": "36GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "459a8d86cc84",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b",
-          "name": "35b-a3b",
-          "parameter_size": "35B",
-          "quantization": "Default",
-          "size_bytes": 38654705664,
-          "size_formatted": "36GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "459a8d86cc84",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b-q4_K_M",
-          "name": "35b-a3b-q4_K_M",
-          "parameter_size": "35B",
-          "quantization": "Q4_K_M",
-          "size_bytes": 39728447488,
-          "size_formatted": "37GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "2590105c1e3f",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b-bf16",
-          "name": "35b-a3b-bf16",
-          "parameter_size": "35B",
-          "quantization": "F16",
-          "size_bytes": 122406567936,
-          "size_formatted": "114GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "bf3b630c1161",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b-gguf-bf16",
-          "name": "35b-a3b-gguf-bf16",
-          "parameter_size": "35B",
-          "quantization": "F16",
-          "size_bytes": 122406567936,
-          "size_formatted": "114GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "4e15af4fac86",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b-mlx-bf16",
-          "name": "35b-a3b-mlx-bf16",
-          "parameter_size": "35B",
-          "quantization": "F16",
-          "size_bytes": 122406567936,
-          "size_formatted": "114GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "c1783596f440",
-          "updated_at": "6 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "qwen4:35b-a3b-nvfp4",
-          "name": "35b-a3b-nvfp4",
-          "parameter_size": "35B",
-          "quantization": "Default",
-          "size_bytes": 38654705664,
-          "size_formatted": "36GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "3586b16b4539",
-          "updated_at": "6 days ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
       "id": "exaone-deep",
       "name": "exaone-deep",
       "source": "ollama_library",
@@ -96427,7 +96427,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 815800,
+      "pulls_count": 816000,
       "tags_count": 13,
       "updated_at": "Mar 19, 2025 5:04 PM UTC",
       "updated_full_date": "Mar 19, 2025 5:04 PM UTC",
@@ -96649,7 +96649,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 794300,
+      "pulls_count": 795000,
       "tags_count": 9,
       "updated_at": "Oct 18, 2026 9:14 PM UTC",
       "updated_full_date": "Oct 18, 2026 9:14 PM UTC",
@@ -96813,7 +96813,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 775100,
+      "pulls_count": 775700,
       "tags_count": 7,
       "updated_at": "Sep 27, 2025 12:46 AM UTC",
       "updated_full_date": "Sep 27, 2025 12:46 AM UTC",
@@ -96947,7 +96947,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 773600,
+      "pulls_count": 774100,
       "tags_count": 18,
       "updated_at": "Jan 30, 2024 9:39 AM UTC",
       "updated_full_date": "Jan 30, 2024 9:39 AM UTC",
@@ -97235,7 +97235,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 767200,
+      "pulls_count": 767400,
       "tags_count": 17,
       "updated_at": "Oct 29, 2023 6:00 AM UTC",
       "updated_full_date": "Oct 29, 2023 6:00 AM UTC",
@@ -97510,7 +97510,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 762900,
+      "pulls_count": 763400,
       "tags_count": 17,
       "updated_at": "Sep 18, 2024 8:21 PM UTC",
       "updated_full_date": "Sep 18, 2024 8:21 PM UTC",
@@ -97787,7 +97787,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 742200,
+      "pulls_count": 744700,
       "tags_count": 48,
       "updated_at": "May 19, 2026 9:58 PM UTC",
       "updated_full_date": "May 19, 2026 9:58 PM UTC",
@@ -98496,7 +98496,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 740400,
+      "pulls_count": 741200,
       "tags_count": 3,
       "updated_at": "Nov 19, 2025 8:26 PM UTC",
       "updated_full_date": "Nov 19, 2025 8:26 PM UTC",
@@ -98574,7 +98574,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 734000,
+      "pulls_count": 734500,
       "tags_count": 17,
       "updated_at": "Jul 9, 2024 1:33 AM UTC",
       "updated_full_date": "Jul 9, 2024 1:33 AM UTC",
@@ -98849,7 +98849,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 722200,
+      "pulls_count": 722500,
       "tags_count": 9,
       "updated_at": "Nov 18, 2024 7:31 AM UTC",
       "updated_full_date": "Nov 18, 2024 7:31 AM UTC",
@@ -99011,7 +99011,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 689000,
+      "pulls_count": 689300,
       "tags_count": 18,
       "updated_at": "Oct 28, 2023 3:29 PM UTC",
       "updated_full_date": "Oct 28, 2023 3:29 PM UTC",
@@ -99300,7 +99300,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 668100,
+      "pulls_count": 668400,
       "tags_count": 17,
       "updated_at": "Oct 16, 2024 11:10 PM UTC",
       "updated_full_date": "Oct 16, 2024 11:10 PM UTC",
@@ -99574,7 +99574,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 653500,
+      "pulls_count": 653700,
       "tags_count": 17,
       "updated_at": "Sep 9, 2024 5:16 AM UTC",
       "updated_full_date": "Sep 9, 2024 5:16 AM UTC",
@@ -99850,7 +99850,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 648500,
+      "pulls_count": 649200,
       "tags_count": 13,
       "updated_at": "Dec 10, 2024 8:03 AM UTC",
       "updated_full_date": "Dec 10, 2024 8:03 AM UTC",
@@ -99869,7 +99869,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "c7c4e3d1ca22",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99883,7 +99883,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "13644fc3d28e",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99897,7 +99897,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "c7c4e3d1ca22",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99911,7 +99911,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "f2f69abac3da",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99925,7 +99925,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "13644fc3d28e",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99939,7 +99939,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "283184b139f7",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99953,7 +99953,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "599ce5e8a3bb",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99967,7 +99967,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "c7c4e3d1ca22",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99981,7 +99981,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "dc6fcd786b42",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -99995,7 +99995,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "5b3ebd118bcc",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -100009,7 +100009,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "f2f69abac3da",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -100023,7 +100023,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "aa9dadfef613",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         },
         {
@@ -100037,7 +100037,7 @@
           "context_formatted": "32K",
           "input_type": "Text",
           "digest": "323957e0b2cf",
-          "updated_at": "1 year ago",
+          "updated_at": "2 years ago",
           "is_cloud": false
         }
       ],
@@ -100068,7 +100068,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 636800,
+      "pulls_count": 637200,
       "tags_count": 19,
       "updated_at": "Oct 29, 2023 6:38 AM UTC",
       "updated_full_date": "Oct 29, 2023 6:38 AM UTC",
@@ -100372,7 +100372,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 635200,
+      "pulls_count": 635600,
       "tags_count": 9,
       "updated_at": "Dec 5, 2025 4:37 AM UTC",
       "updated_full_date": "Dec 5, 2025 4:37 AM UTC",
@@ -100537,7 +100537,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 630600,
+      "pulls_count": 631000,
       "tags_count": 17,
       "updated_at": "Nov 15, 2024 11:37 PM UTC",
       "updated_full_date": "Nov 15, 2024 11:37 PM UTC",
@@ -100811,7 +100811,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 630000,
+      "pulls_count": 630300,
       "tags_count": 18,
       "updated_at": "Dec 20, 2024 1:05 AM UTC",
       "updated_full_date": "Dec 20, 2024 1:05 AM UTC",
@@ -101099,7 +101099,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 610700,
+      "pulls_count": 611200,
       "tags_count": 17,
       "updated_at": "Jul 22, 2024 11:54 PM UTC",
       "updated_full_date": "Jul 22, 2024 11:54 PM UTC",
@@ -101373,7 +101373,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 609800,
+      "pulls_count": 610100,
       "tags_count": 18,
       "updated_at": "Dec 27, 2023 8:51 PM UTC",
       "updated_full_date": "Dec 27, 2023 8:51 PM UTC",
@@ -101661,7 +101661,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 608200,
+      "pulls_count": 608500,
       "tags_count": 19,
       "updated_at": "Jan 11, 2024 1:25 AM UTC",
       "updated_full_date": "Jan 11, 2024 1:25 AM UTC",
@@ -101963,7 +101963,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 605200,
+      "pulls_count": 605500,
       "tags_count": 17,
       "updated_at": "Jul 16, 2024 5:04 PM UTC",
       "updated_full_date": "Jul 16, 2024 5:04 PM UTC",
@@ -102240,7 +102240,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 600600,
+      "pulls_count": 600900,
       "tags_count": 18,
       "updated_at": "Sep 18, 2024 10:27 PM UTC",
       "updated_full_date": "Sep 18, 2024 10:27 PM UTC",
@@ -102531,7 +102531,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 596200,
+      "pulls_count": 596500,
       "tags_count": 18,
       "updated_at": "Dec 5, 2023 11:59 PM UTC",
       "updated_full_date": "Dec 5, 2023 11:59 PM UTC",
@@ -102819,7 +102819,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 583600,
+      "pulls_count": 583900,
       "tags_count": 17,
       "updated_at": "Dec 27, 2023 8:51 PM UTC",
       "updated_full_date": "Dec 27, 2023 8:51 PM UTC",
@@ -103093,7 +103093,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 583400,
+      "pulls_count": 583600,
       "tags_count": 18,
       "updated_at": "Dec 29, 2023 10:06 PM UTC",
       "updated_full_date": "Dec 29, 2023 10:06 PM UTC",
@@ -103381,7 +103381,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 579500,
+      "pulls_count": 579700,
       "tags_count": 17,
       "updated_at": "May 14, 2024 1:46 AM UTC",
       "updated_full_date": "May 14, 2024 1:46 AM UTC",
@@ -103655,7 +103655,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 578300,
+      "pulls_count": 578600,
       "tags_count": 18,
       "updated_at": "Dec 29, 2023 3:35 AM UTC",
       "updated_full_date": "Dec 29, 2023 3:35 AM UTC",
@@ -103949,7 +103949,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 577100,
+      "pulls_count": 578600,
       "tags_count": 6,
       "updated_at": "Oct 20, 2026 1:50 PM UTC",
       "updated_full_date": "Oct 20, 2026 1:50 PM UTC",
@@ -104069,7 +104069,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 573200,
+      "pulls_count": 573500,
       "tags_count": 17,
       "updated_at": "Sep 18, 2024 6:29 PM UTC",
       "updated_full_date": "Sep 18, 2024 6:29 PM UTC",
@@ -104343,7 +104343,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 567700,
+      "pulls_count": 568000,
       "tags_count": 17,
       "updated_at": "Jan 29, 2024 11:52 PM UTC",
       "updated_full_date": "Jan 29, 2024 11:52 PM UTC",
@@ -104618,7 +104618,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 562900,
+      "pulls_count": 563100,
       "tags_count": 17,
       "updated_at": "Jul 18, 2024 4:39 PM UTC",
       "updated_full_date": "Jul 18, 2024 4:39 PM UTC",
@@ -104892,7 +104892,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 561700,
+      "pulls_count": 561900,
       "tags_count": 17,
       "updated_at": "Nov 2, 2023 10:27 PM UTC",
       "updated_full_date": "Nov 2, 2023 10:27 PM UTC",
@@ -105169,7 +105169,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 557500,
+      "pulls_count": 557900,
       "tags_count": 1,
       "updated_at": "Jun 1, 2026 1:34 AM UTC",
       "updated_full_date": "Jun 1, 2026 1:34 AM UTC",
@@ -105219,7 +105219,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 554900,
+      "pulls_count": 555100,
       "tags_count": 17,
       "updated_at": "Oct 28, 2023 7:41 PM UTC",
       "updated_full_date": "Oct 28, 2023 7:41 PM UTC",
@@ -105494,7 +105494,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 553700,
+      "pulls_count": 554100,
       "tags_count": 5,
       "updated_at": "Dec 9, 2025 7:48 AM UTC",
       "updated_full_date": "Dec 9, 2025 7:48 AM UTC",
@@ -105602,7 +105602,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 551500,
+      "pulls_count": 552700,
       "tags_count": 2,
       "updated_at": "Aug 13, 2026 3:00 PM UTC",
       "updated_full_date": "Aug 13, 2026 3:00 PM UTC",
@@ -105666,7 +105666,7 @@
         "code": true,
         "embedding": false
       },
-      "pulls_count": 547300,
+      "pulls_count": 547500,
       "tags_count": 17,
       "updated_at": "Oct 29, 2023 7:52 AM UTC",
       "updated_full_date": "Oct 29, 2023 7:52 AM UTC",
@@ -105940,7 +105940,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 539500,
+      "pulls_count": 539900,
       "tags_count": 16,
       "updated_at": "Oct 29, 2023 10:48 AM UTC",
       "updated_full_date": "Oct 29, 2023 10:48 AM UTC",
@@ -106203,7 +106203,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 538400,
+      "pulls_count": 539300,
       "tags_count": 1,
       "updated_at": "Apr 20, 2026 8:09 PM UTC",
       "updated_full_date": "Apr 20, 2026 8:09 PM UTC",
@@ -106251,7 +106251,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 531200,
+      "pulls_count": 531700,
       "tags_count": 16,
       "updated_at": "Nov 17, 2023 9:54 PM UTC",
       "updated_full_date": "Nov 17, 2023 9:54 PM UTC",
@@ -106512,7 +106512,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 528900,
+      "pulls_count": 529600,
       "tags_count": 3,
       "updated_at": "Dec 4, 2024 11:57 PM UTC",
       "updated_full_date": "Dec 4, 2024 11:57 PM UTC",
@@ -106592,7 +106592,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 520700,
+      "pulls_count": 521400,
       "tags_count": 9,
       "updated_at": "Apr 16, 2026 12:08 AM UTC",
       "updated_full_date": "Apr 16, 2026 12:08 AM UTC",
@@ -106757,7 +106757,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 512800,
+      "pulls_count": 514100,
       "tags_count": 15,
       "updated_at": "Aug 28, 2026 7:09 PM UTC",
       "updated_full_date": "Aug 28, 2026 7:09 PM UTC",
@@ -107006,7 +107006,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 509300,
+      "pulls_count": 509900,
       "tags_count": 15,
       "updated_at": "Dec 16, 2025 5:55 AM UTC",
       "updated_full_date": "Dec 16, 2025 5:55 AM UTC",
@@ -107254,7 +107254,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 501900,
+      "pulls_count": 502100,
       "tags_count": 9,
       "updated_at": "Feb 26, 2025 5:48 AM UTC",
       "updated_full_date": "Feb 26, 2025 5:48 AM UTC",
@@ -107418,7 +107418,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 468100,
+      "pulls_count": 470600,
       "tags_count": 1,
       "updated_at": "Aug 28, 2026 3:00 PM UTC",
       "updated_full_date": "Aug 28, 2026 3:00 PM UTC",
@@ -107470,7 +107470,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 466200,
+      "pulls_count": 467200,
       "tags_count": 6,
       "updated_at": "Dec 18, 2024 4:11 AM UTC",
       "updated_full_date": "Dec 18, 2024 4:11 AM UTC",
@@ -107592,7 +107592,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 456800,
+      "pulls_count": 457000,
       "tags_count": 13,
       "updated_at": "Dec 4, 2024 8:10 AM UTC",
       "updated_full_date": "Dec 4, 2024 8:10 AM UTC",
@@ -107813,7 +107813,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 455800,
+      "pulls_count": 456100,
       "tags_count": 5,
       "updated_at": "May 5, 2026 11:14 PM UTC",
       "updated_full_date": "May 5, 2026 11:14 PM UTC",
@@ -107920,7 +107920,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 449100,
+      "pulls_count": 449300,
       "tags_count": 9,
       "updated_at": "Feb 21, 2025 3:28 PM UTC",
       "updated_full_date": "Feb 21, 2025 3:28 PM UTC",
@@ -108083,7 +108083,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 444800,
+      "pulls_count": 445100,
       "tags_count": 9,
       "updated_at": "Dec 21, 2024 3:58 AM UTC",
       "updated_full_date": "Dec 21, 2024 3:58 AM UTC",
@@ -108248,7 +108248,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 440800,
+      "pulls_count": 442100,
       "tags_count": 10,
       "updated_at": "Oct 15, 2026 6:20 AM UTC",
       "updated_full_date": "Oct 15, 2026 6:20 AM UTC",
@@ -108404,6 +108404,111 @@
       "family": "lfm"
     },
     {
+      "id": "inkling-2-mini",
+      "name": "inkling-2-mini",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/inkling-2-mini",
+      "tags_page_url": "https://ollama.com/library/inkling-2-mini/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 408600,
+      "tags_count": 5,
+      "updated_at": "Dec 4, 2026 10:58 PM UTC",
+      "updated_full_date": "Dec 4, 2026 10:58 PM UTC",
+      "updated_date_key": 202612042258,
+      "is_cloud": false,
+      "default_tag": "inkling-2-mini:latest",
+      "variants": [
+        {
+          "tag": "inkling-2-mini:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 20401094656,
+          "size_formatted": "19GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "6a6349e358df",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "inkling-2-mini:26b-a5b",
+          "name": "26b-a5b",
+          "parameter_size": "26B",
+          "quantization": "Default",
+          "size_bytes": 20401094656,
+          "size_formatted": "19GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "6a6349e358df",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "inkling-2-mini:26b-a5b-dflash2-nvfp4",
+          "name": "26b-a5b-dflash2-nvfp4",
+          "parameter_size": "26B",
+          "quantization": "Default",
+          "size_bytes": 21474836480,
+          "size_formatted": "20GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "a258bde04357",
+          "updated_at": "5 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "inkling-2-mini:26b-a5b-nvfp4",
+          "name": "26b-a5b-nvfp4",
+          "parameter_size": "26B",
+          "quantization": "Default",
+          "size_bytes": 21474836480,
+          "size_formatted": "20GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "d183b1321cb5",
+          "updated_at": "2 weeks ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "inkling-2-mini:26b-a5b-iq4_NL",
+          "name": "26b-a5b-iq4_NL",
+          "parameter_size": "26B",
+          "quantization": "Q4_NL",
+          "size_bytes": 20401094656,
+          "size_formatted": "19GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "7a228e6f7e55",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "dbrx",
       "name": "dbrx",
       "source": "ollama_library",
@@ -108424,7 +108529,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 401000,
+      "pulls_count": 401300,
       "tags_count": 7,
       "updated_at": "Apr 16, 2024 4:18 AM UTC",
       "updated_full_date": "Apr 16, 2024 4:18 AM UTC",
@@ -108559,7 +108664,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 400500,
+      "pulls_count": 401000,
       "tags_count": 5,
       "updated_at": "Dec 12, 2025 1:21 AM UTC",
       "updated_full_date": "Dec 12, 2025 1:21 AM UTC",
@@ -108667,7 +108772,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 397700,
+      "pulls_count": 398100,
       "tags_count": 1,
       "updated_at": "Jun 16, 2026 5:39 PM UTC",
       "updated_full_date": "Jun 16, 2026 5:39 PM UTC",
@@ -108697,111 +108802,6 @@
       "family": "glm"
     },
     {
-      "id": "inkling-2-mini",
-      "name": "inkling-2-mini",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/inkling-2-mini",
-      "tags_page_url": "https://ollama.com/library/inkling-2-mini/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 394700,
-      "tags_count": 5,
-      "updated_at": "Dec 4, 2026 10:58 PM UTC",
-      "updated_full_date": "Dec 4, 2026 10:58 PM UTC",
-      "updated_date_key": 202612042258,
-      "is_cloud": false,
-      "default_tag": "inkling-2-mini:latest",
-      "variants": [
-        {
-          "tag": "inkling-2-mini:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 20401094656,
-          "size_formatted": "19GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "6a6349e358df",
-          "updated_at": "1 week ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "inkling-2-mini:26b-a5b",
-          "name": "26b-a5b",
-          "parameter_size": "26B",
-          "quantization": "Default",
-          "size_bytes": 20401094656,
-          "size_formatted": "19GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "6a6349e358df",
-          "updated_at": "1 week ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "inkling-2-mini:26b-a5b-dflash2-nvfp4",
-          "name": "26b-a5b-dflash2-nvfp4",
-          "parameter_size": "26B",
-          "quantization": "Default",
-          "size_bytes": 21474836480,
-          "size_formatted": "20GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "a258bde04357",
-          "updated_at": "4 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "inkling-2-mini:26b-a5b-nvfp4",
-          "name": "26b-a5b-nvfp4",
-          "parameter_size": "26B",
-          "quantization": "Default",
-          "size_bytes": 21474836480,
-          "size_formatted": "20GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "d183b1321cb5",
-          "updated_at": "2 weeks ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "inkling-2-mini:26b-a5b-iq4_NL",
-          "name": "26b-a5b-iq4_NL",
-          "parameter_size": "26B",
-          "quantization": "Q4_NL",
-          "size_bytes": 20401094656,
-          "size_formatted": "19GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "7a228e6f7e55",
-          "updated_at": "1 week ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
       "id": "granite4.2",
       "name": "granite4.2",
       "source": "ollama_library",
@@ -108824,7 +108824,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 387400,
+      "pulls_count": 389700,
       "tags_count": 49,
       "updated_at": "Aug 27, 2026 9:41 PM UTC",
       "updated_full_date": "Aug 27, 2026 9:41 PM UTC",
@@ -109547,7 +109547,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 372700,
+      "pulls_count": 373200,
       "tags_count": 5,
       "updated_at": "Jan 16, 2025 10:27 PM UTC",
       "updated_full_date": "Jan 16, 2025 10:27 PM UTC",
@@ -109653,7 +109653,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 369100,
+      "pulls_count": 369600,
       "tags_count": 7,
       "updated_at": "Nov 19, 2023 1:58 PM UTC",
       "updated_full_date": "Nov 19, 2023 1:58 PM UTC",
@@ -109788,7 +109788,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 368800,
+      "pulls_count": 369000,
       "tags_count": 10,
       "updated_at": "Nov 19, 2024 11:33 PM UTC",
       "updated_full_date": "Nov 19, 2024 11:33 PM UTC",
@@ -109964,7 +109964,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 347200,
+      "pulls_count": 347400,
       "tags_count": 5,
       "updated_at": "May 1, 2025 3:53 AM UTC",
       "updated_full_date": "May 1, 2025 3:53 AM UTC",
@@ -110050,6 +110050,70 @@
       "family": "phi"
     },
     {
+      "id": "deepseek-v4.1-flash",
+      "name": "deepseek-v4.1-flash",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models.",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/deepseek-v4.1-flash",
+      "tags_page_url": "https://ollama.com/library/deepseek-v4.1-flash/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "cloud"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 337700,
+      "tags_count": 2,
+      "updated_at": "Oct 17, 2026 10:00 AM UTC",
+      "updated_full_date": "Oct 17, 2026 10:00 AM UTC",
+      "updated_date_key": 202610171000,
+      "is_cloud": true,
+      "default_tag": "deepseek-v4.1-flash:cloud",
+      "variants": [
+        {
+          "tag": "deepseek-v4.1-flash:cloud",
+          "name": "cloud",
+          "parameter_size": "",
+          "quantization": "Cloud",
+          "size_bytes": 0,
+          "size_formatted": "Medium Usage",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "567966df89fe",
+          "updated_at": "1 month ago",
+          "is_cloud": true
+        },
+        {
+          "tag": "deepseek-v4.1-flash:1017-cloud",
+          "name": "1017-cloud",
+          "parameter_size": "",
+          "quantization": "Cloud",
+          "size_bytes": 0,
+          "size_formatted": "Medium Usage",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "567966df89fe",
+          "updated_at": "1 month ago",
+          "is_cloud": true
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "qwen3.8-flash-next",
       "name": "qwen3.8-flash-next",
       "source": "ollama_library",
@@ -110072,7 +110136,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 336500,
+      "pulls_count": 337400,
       "tags_count": 6,
       "updated_at": "Nov 9, 2026 11:57 PM UTC",
       "updated_full_date": "Nov 9, 2026 11:57 PM UTC",
@@ -110091,7 +110155,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "5fcb32f20cb4",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -110161,7 +110225,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "5fcb32f20cb4",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         }
       ],
@@ -110196,7 +110260,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 335900,
+      "pulls_count": 336300,
       "tags_count": 10,
       "updated_at": "Dec 16, 2025 5:56 AM UTC",
       "updated_full_date": "Dec 16, 2025 5:56 AM UTC",
@@ -110352,70 +110416,6 @@
       "family": ""
     },
     {
-      "id": "deepseek-v4.1-flash",
-      "name": "deepseek-v4.1-flash",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Designed for greater capability, faster inference, higher throughput, and scaling to larger models.",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/deepseek-v4.1-flash",
-      "tags_page_url": "https://ollama.com/library/deepseek-v4.1-flash/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking",
-        "cloud"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 335900,
-      "tags_count": 2,
-      "updated_at": "Oct 17, 2026 10:00 AM UTC",
-      "updated_full_date": "Oct 17, 2026 10:00 AM UTC",
-      "updated_date_key": 202610171000,
-      "is_cloud": true,
-      "default_tag": "deepseek-v4.1-flash:cloud",
-      "variants": [
-        {
-          "tag": "deepseek-v4.1-flash:cloud",
-          "name": "cloud",
-          "parameter_size": "",
-          "quantization": "Cloud",
-          "size_bytes": 0,
-          "size_formatted": "Medium Usage",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "567966df89fe",
-          "updated_at": "1 month ago",
-          "is_cloud": true
-        },
-        {
-          "tag": "deepseek-v4.1-flash:1017-cloud",
-          "name": "1017-cloud",
-          "parameter_size": "",
-          "quantization": "Cloud",
-          "size_bytes": 0,
-          "size_formatted": "Medium Usage",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "567966df89fe",
-          "updated_at": "1 month ago",
-          "is_cloud": true
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
       "id": "deepseek-v2.5",
       "name": "deepseek-v2.5",
       "source": "ollama_library",
@@ -110436,7 +110436,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 327100,
+      "pulls_count": 327400,
       "tags_count": 7,
       "updated_at": "Sep 11, 2024 7:31 PM UTC",
       "updated_full_date": "Sep 11, 2024 7:31 PM UTC",
@@ -110571,7 +110571,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 322000,
+      "pulls_count": 322300,
       "tags_count": 3,
       "updated_at": "Aug 7, 2024 12:04 AM UTC",
       "updated_full_date": "Aug 7, 2024 12:04 AM UTC",
@@ -110649,7 +110649,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 291800,
+      "pulls_count": 292000,
       "tags_count": 5,
       "updated_at": "Dec 30, 2024 9:33 PM UTC",
       "updated_full_date": "Dec 30, 2024 9:33 PM UTC",
@@ -110761,7 +110761,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 286300,
+      "pulls_count": 291700,
       "tags_count": 21,
       "updated_at": "Oct 15, 2026 5:40 AM UTC",
       "updated_full_date": "Oct 15, 2026 5:40 AM UTC",
@@ -111091,7 +111091,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 277900,
+      "pulls_count": 278400,
       "tags_count": 1,
       "updated_at": "Jun 13, 2026 12:26 AM UTC",
       "updated_full_date": "Jun 13, 2026 12:26 AM UTC",
@@ -111110,7 +111110,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "eda07a659237",
-          "updated_at": "5 months ago",
+          "updated_at": "6 months ago",
           "is_cloud": true
         }
       ],
@@ -111147,7 +111147,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 274700,
+      "pulls_count": 277200,
       "tags_count": 9,
       "updated_at": "Oct 16, 2026 2:53 PM UTC",
       "updated_full_date": "Oct 16, 2026 2:53 PM UTC",
@@ -111309,7 +111309,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 265500,
+      "pulls_count": 266700,
       "tags_count": 1,
       "updated_at": "Aug 26, 2026 2:00 PM UTC",
       "updated_full_date": "Aug 26, 2026 2:00 PM UTC",
@@ -111360,7 +111360,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 264100,
+      "pulls_count": 264400,
       "tags_count": 5,
       "updated_at": "Mar 13, 2025 12:39 PM UTC",
       "updated_full_date": "Mar 13, 2025 12:39 PM UTC",
@@ -111466,7 +111466,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 258900,
+      "pulls_count": 259400,
       "tags_count": 5,
       "updated_at": "Nov 19, 2025 6:22 PM UTC",
       "updated_full_date": "Nov 19, 2025 6:22 PM UTC",
@@ -111573,7 +111573,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 257300,
+      "pulls_count": 257800,
       "tags_count": 5,
       "updated_at": "Apr 16, 2026 12:04 AM UTC",
       "updated_full_date": "Apr 16, 2026 12:04 AM UTC",
@@ -111680,7 +111680,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 245900,
+      "pulls_count": 246400,
       "tags_count": 4,
       "updated_at": "Dec 18, 2025 7:03 AM UTC",
       "updated_full_date": "Dec 18, 2025 7:03 AM UTC",
@@ -111772,7 +111772,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 242400,
+      "pulls_count": 242600,
       "tags_count": 5,
       "updated_at": "Dec 4, 2024 8:14 AM UTC",
       "updated_full_date": "Dec 4, 2024 8:14 AM UTC",
@@ -111879,7 +111879,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 224700,
+      "pulls_count": 224800,
       "tags_count": 5,
       "updated_at": "Feb 28, 2025 9:28 PM UTC",
       "updated_full_date": "Feb 28, 2025 9:28 PM UTC",
@@ -111989,7 +111989,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 220800,
+      "pulls_count": 222800,
       "tags_count": 13,
       "updated_at": "Oct 14, 2026 2:24 AM UTC",
       "updated_full_date": "Oct 14, 2026 2:24 AM UTC",
@@ -112184,6 +112184,154 @@
       "status": "active"
     },
     {
+      "id": "mimo-v2.6",
+      "name": "mimo-v2.6",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/mimo-v2.6",
+      "tags_page_url": "https://ollama.com/library/mimo-v2.6/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "9b"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 222200,
+      "tags_count": 8,
+      "updated_at": "Nov 3, 2026 4:14 PM UTC",
+      "updated_full_date": "Nov 3, 2026 4:14 PM UTC",
+      "updated_date_key": 202611031614,
+      "is_cloud": false,
+      "default_tag": "mimo-v2.6:latest",
+      "variants": [
+        {
+          "tag": "mimo-v2.6:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 7086696038,
+          "size_formatted": "6.6GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "4af06b564ed4",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b",
+          "name": "9b",
+          "parameter_size": "9B",
+          "quantization": "Default",
+          "size_bytes": 7086696038,
+          "size_formatted": "6.6GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "4af06b564ed4",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-gguf-bf16",
+          "name": "9b-gguf-bf16",
+          "parameter_size": "9B",
+          "quantization": "F16",
+          "size_bytes": 20401094656,
+          "size_formatted": "19GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "08ec2ae01ade",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-mlx-bf16",
+          "name": "9b-mlx-bf16",
+          "parameter_size": "9B",
+          "quantization": "F16",
+          "size_bytes": 20401094656,
+          "size_formatted": "19GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "98bfe7751130",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-mxfp8",
+          "name": "9b-mxfp8",
+          "parameter_size": "9B",
+          "quantization": "Default",
+          "size_bytes": 11811160064,
+          "size_formatted": "11GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "74dc9c06c486",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-nvfp4",
+          "name": "9b-nvfp4",
+          "parameter_size": "9B",
+          "quantization": "Default",
+          "size_bytes": 9341553868,
+          "size_formatted": "8.7GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "13e6cddd37a6",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-q4_K_M",
+          "name": "9b-q4_K_M",
+          "parameter_size": "9B",
+          "quantization": "Q4_K_M",
+          "size_bytes": 7086696038,
+          "size_formatted": "6.6GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "cc58eacf0e3e",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "mimo-v2.6:9b-q8_0",
+          "name": "9b-q8_0",
+          "parameter_size": "9B",
+          "quantization": "Q8_0",
+          "size_bytes": 10737418240,
+          "size_formatted": "10GB",
+          "context_length": 262144,
+          "context_formatted": "256K",
+          "input_type": "Image",
+          "digest": "37f7310de102",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "laguna-s-2.1",
       "name": "laguna-s-2.1",
       "source": "ollama_library",
@@ -112205,7 +112353,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 220500,
+      "pulls_count": 221100,
       "tags_count": 8,
       "updated_at": "Aug 28, 2026 6:53 PM UTC",
       "updated_full_date": "Aug 28, 2026 6:53 PM UTC",
@@ -112333,154 +112481,6 @@
       "family": ""
     },
     {
-      "id": "mimo-v2.6",
-      "name": "mimo-v2.6",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "MiMo-V2.6-Distill-Qwen-9B is Xiaomi MiMo’s 9B model for code and agent workflows",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/mimo-v2.6",
-      "tags_page_url": "https://ollama.com/library/mimo-v2.6/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking",
-        "9b"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 220300,
-      "tags_count": 8,
-      "updated_at": "Nov 3, 2026 4:14 PM UTC",
-      "updated_full_date": "Nov 3, 2026 4:14 PM UTC",
-      "updated_date_key": 202611031614,
-      "is_cloud": false,
-      "default_tag": "mimo-v2.6:latest",
-      "variants": [
-        {
-          "tag": "mimo-v2.6:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 7086696038,
-          "size_formatted": "6.6GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "4af06b564ed4",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b",
-          "name": "9b",
-          "parameter_size": "9B",
-          "quantization": "Default",
-          "size_bytes": 7086696038,
-          "size_formatted": "6.6GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "4af06b564ed4",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-gguf-bf16",
-          "name": "9b-gguf-bf16",
-          "parameter_size": "9B",
-          "quantization": "F16",
-          "size_bytes": 20401094656,
-          "size_formatted": "19GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "08ec2ae01ade",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-mlx-bf16",
-          "name": "9b-mlx-bf16",
-          "parameter_size": "9B",
-          "quantization": "F16",
-          "size_bytes": 20401094656,
-          "size_formatted": "19GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "98bfe7751130",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-mxfp8",
-          "name": "9b-mxfp8",
-          "parameter_size": "9B",
-          "quantization": "Default",
-          "size_bytes": 11811160064,
-          "size_formatted": "11GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "74dc9c06c486",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-nvfp4",
-          "name": "9b-nvfp4",
-          "parameter_size": "9B",
-          "quantization": "Default",
-          "size_bytes": 9341553868,
-          "size_formatted": "8.7GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "13e6cddd37a6",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-q4_K_M",
-          "name": "9b-q4_K_M",
-          "parameter_size": "9B",
-          "quantization": "Q4_K_M",
-          "size_bytes": 7086696038,
-          "size_formatted": "6.6GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "cc58eacf0e3e",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "mimo-v2.6:9b-q8_0",
-          "name": "9b-q8_0",
-          "parameter_size": "9B",
-          "quantization": "Q8_0",
-          "size_bytes": 10737418240,
-          "size_formatted": "10GB",
-          "context_length": 262144,
-          "context_formatted": "256K",
-          "input_type": "Image",
-          "digest": "37f7310de102",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
       "id": "ripple-preview",
       "name": "ripple-preview",
       "source": "ollama_library",
@@ -112503,7 +112503,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 219800,
+      "pulls_count": 220700,
       "tags_count": 7,
       "updated_at": "Nov 9, 2026 11:18 PM UTC",
       "updated_full_date": "Nov 9, 2026 11:18 PM UTC",
@@ -112522,7 +112522,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "8cc02e88378d",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112536,7 +112536,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "8cc02e88378d",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112550,7 +112550,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "fa8176b7842a",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112564,7 +112564,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "0510c48c0544",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112578,7 +112578,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "e3b74fd4c9a0",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112592,7 +112592,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "d5ecf76699cf",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         },
         {
@@ -112606,7 +112606,7 @@
           "context_formatted": "2M",
           "input_type": "Text",
           "digest": "69a90109eb59",
-          "updated_at": "4 weeks ago",
+          "updated_at": "1 month ago",
           "is_cloud": false
         }
       ],
@@ -112636,7 +112636,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 201800,
+      "pulls_count": 202600,
       "tags_count": 9,
       "updated_at": "Oct 19, 2026 2:20 AM UTC",
       "updated_full_date": "Oct 19, 2026 2:20 AM UTC",
@@ -112796,7 +112796,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 197700,
+      "pulls_count": 198500,
       "tags_count": 14,
       "updated_at": "Oct 24, 2026 5:45 PM UTC",
       "updated_full_date": "Oct 24, 2026 5:45 PM UTC",
@@ -113028,7 +113028,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 192100,
+      "pulls_count": 192400,
       "tags_count": 3,
       "updated_at": "Oct 29, 2025 2:04 AM UTC",
       "updated_full_date": "Oct 29, 2025 2:04 AM UTC",
@@ -113111,7 +113111,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 187400,
+      "pulls_count": 190500,
       "tags_count": 16,
       "updated_at": "Oct 30, 2026 2:09 AM UTC",
       "updated_full_date": "Oct 30, 2026 2:09 AM UTC",
@@ -113369,7 +113369,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 187100,
+      "pulls_count": 189000,
       "tags_count": 7,
       "updated_at": "Aug 31, 2026 8:58 PM UTC",
       "updated_full_date": "Aug 31, 2026 8:58 PM UTC",
@@ -113505,7 +113505,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 168000,
+      "pulls_count": 168500,
       "tags_count": 1,
       "updated_at": "Jun 4, 2026 12:00 AM UTC",
       "updated_full_date": "Jun 4, 2026 12:00 AM UTC",
@@ -113558,7 +113558,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 163800,
+      "pulls_count": 165400,
       "tags_count": 9,
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
       "updated_full_date": "Oct 14, 2026 2:23 AM UTC",
@@ -113719,7 +113719,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 157500,
+      "pulls_count": 159000,
       "tags_count": 9,
       "updated_at": "Oct 29, 2026 1:43 AM UTC",
       "updated_full_date": "Oct 29, 2026 1:43 AM UTC",
@@ -113879,7 +113879,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 146500,
+      "pulls_count": 146900,
       "tags_count": 5,
       "updated_at": "Oct 13, 2026 2:56 AM UTC",
       "updated_full_date": "Oct 13, 2026 2:56 AM UTC",
@@ -113984,7 +113984,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 141700,
+      "pulls_count": 142600,
       "tags_count": 7,
       "updated_at": "Oct 22, 2026 7:36 PM UTC",
       "updated_full_date": "Oct 22, 2026 7:36 PM UTC",
@@ -114118,7 +114118,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 136100,
+      "pulls_count": 137600,
       "tags_count": 8,
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
       "updated_full_date": "Oct 14, 2026 2:23 AM UTC",
@@ -114266,7 +114266,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 135200,
+      "pulls_count": 135600,
       "tags_count": 1,
       "updated_at": "Jul 27, 2026 3:53 PM UTC",
       "updated_full_date": "Jul 27, 2026 3:53 PM UTC",
@@ -114319,7 +114319,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 127700,
+      "pulls_count": 130400,
       "tags_count": 7,
       "updated_at": "Oct 27, 2026 4:56 PM UTC",
       "updated_full_date": "Oct 27, 2026 4:56 PM UTC",
@@ -114451,7 +114451,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 127200,
+      "pulls_count": 128000,
       "tags_count": 13,
       "updated_at": "Jun 2, 2026 7:54 AM UTC",
       "updated_full_date": "Jun 2, 2026 7:54 AM UTC",
@@ -114671,7 +114671,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 126100,
+      "pulls_count": 127800,
       "tags_count": 5,
       "updated_at": "Oct 14, 2026 2:23 AM UTC",
       "updated_full_date": "Oct 14, 2026 2:23 AM UTC",
@@ -114778,7 +114778,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 120200,
+      "pulls_count": 121500,
       "tags_count": 10,
       "updated_at": "Oct 23, 2026 9:18 PM UTC",
       "updated_full_date": "Oct 23, 2026 9:18 PM UTC",
@@ -114954,7 +114954,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 110700,
+      "pulls_count": 111800,
       "tags_count": 11,
       "updated_at": "Nov 4, 2026 11:26 PM UTC",
       "updated_full_date": "Nov 4, 2026 11:26 PM UTC",
@@ -115144,7 +115144,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 110400,
+      "pulls_count": 111100,
       "tags_count": 8,
       "updated_at": "Oct 29, 2026 1:59 AM UTC",
       "updated_full_date": "Oct 29, 2026 1:59 AM UTC",
@@ -115290,7 +115290,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 109700,
+      "pulls_count": 110200,
       "tags_count": 7,
       "updated_at": "Jun 18, 2026 1:39 AM UTC",
       "updated_full_date": "Jun 18, 2026 1:39 AM UTC",
@@ -115428,7 +115428,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 106100,
+      "pulls_count": 107800,
       "tags_count": 8,
       "updated_at": "Oct 27, 2026 4:56 PM UTC",
       "updated_full_date": "Oct 27, 2026 4:56 PM UTC",
@@ -115574,7 +115574,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 96000,
+      "pulls_count": 96700,
       "tags_count": 13,
       "updated_at": "Jun 2, 2026 8:02 AM UTC",
       "updated_full_date": "Jun 2, 2026 8:02 AM UTC",
@@ -115795,7 +115795,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 90600,
+      "pulls_count": 91500,
       "tags_count": 9,
       "updated_at": "Oct 29, 2026 1:50 AM UTC",
       "updated_full_date": "Oct 29, 2026 1:50 AM UTC",
@@ -115956,7 +115956,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 88100,
+      "pulls_count": 88500,
       "tags_count": 1,
       "updated_at": "Oct 16, 2026 1:00 PM UTC",
       "updated_full_date": "Oct 16, 2026 1:00 PM UTC",
@@ -116005,7 +116005,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 77700,
+      "pulls_count": 78300,
       "tags_count": 5,
       "updated_at": "Nov 3, 2026 8:39 PM UTC",
       "updated_full_date": "Nov 3, 2026 8:39 PM UTC",
@@ -116111,7 +116111,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 76900,
+      "pulls_count": 77400,
       "tags_count": 8,
       "updated_at": "Oct 29, 2026 1:55 AM UTC",
       "updated_full_date": "Oct 29, 2026 1:55 AM UTC",
@@ -116258,7 +116258,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 74400,
+      "pulls_count": 75800,
       "tags_count": 6,
       "updated_at": "Oct 17, 2026 10:30 PM UTC",
       "updated_full_date": "Oct 17, 2026 10:30 PM UTC",
@@ -116378,7 +116378,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 66700,
+      "pulls_count": 67100,
       "tags_count": 1,
       "updated_at": "Oct 19, 2026 4:00 PM UTC",
       "updated_full_date": "Oct 19, 2026 4:00 PM UTC",
@@ -116427,7 +116427,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 66000,
+      "pulls_count": 66400,
       "tags_count": 16,
       "updated_at": "Jun 10, 2026 9:07 PM UTC",
       "updated_full_date": "Jun 10, 2026 9:07 PM UTC",
@@ -116667,6 +116667,168 @@
       "family": "granite"
     },
     {
+      "id": "nemotron-3.5-super",
+      "name": "nemotron-3.5-super",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/nemotron-3.5-super",
+      "tags_page_url": "https://ollama.com/library/nemotron-3.5-super/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "120b"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 65200,
+      "tags_count": 9,
+      "updated_at": "Oct 15, 2026 5:36 PM UTC",
+      "updated_full_date": "Oct 15, 2026 5:36 PM UTC",
+      "updated_date_key": 202610151736,
+      "is_cloud": false,
+      "default_tag": "nemotron-3.5-super:latest",
+      "variants": [
+        {
+          "tag": "nemotron-3.5-super:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 85899345920,
+          "size_formatted": "80GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "d84f81c512c4",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b",
+          "name": "120b",
+          "parameter_size": "120B",
+          "quantization": "Default",
+          "size_bytes": 85899345920,
+          "size_formatted": "80GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "d84f81c512c4",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b",
+          "name": "120b-a12b",
+          "parameter_size": "120B",
+          "quantization": "Default",
+          "size_bytes": 85899345920,
+          "size_formatted": "80GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "d84f81c512c4",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-bf16",
+          "name": "120b-a12b-bf16",
+          "parameter_size": "120B",
+          "quantization": "F16",
+          "size_bytes": 267361714176,
+          "size_formatted": "249GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "45c225544aa0",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-mlx-bf16",
+          "name": "120b-a12b-mlx-bf16",
+          "parameter_size": "120B",
+          "quantization": "F16",
+          "size_bytes": 267361714176,
+          "size_formatted": "249GB",
+          "context_length": 0,
+          "context_formatted": "",
+          "input_type": "Image",
+          "digest": "93aa29b11e26",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-mxfp8",
+          "name": "120b-a12b-mxfp8",
+          "parameter_size": "120B",
+          "quantization": "Default",
+          "size_bytes": 139586437120,
+          "size_formatted": "130GB",
+          "context_length": 0,
+          "context_formatted": "",
+          "input_type": "Image",
+          "digest": "dda000e80902",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-nvfp4",
+          "name": "120b-a12b-nvfp4",
+          "parameter_size": "120B",
+          "quantization": "Default",
+          "size_bytes": 85899345920,
+          "size_formatted": "80GB",
+          "context_length": 0,
+          "context_formatted": "",
+          "input_type": "Image",
+          "digest": "aba4cee1e75e",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-q4_K_M",
+          "name": "120b-a12b-q4_K_M",
+          "parameter_size": "120B",
+          "quantization": "Q4_K_M",
+          "size_bytes": 96636764160,
+          "size_formatted": "90GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "8a58f3e60082",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "nemotron-3.5-super:120b-a12b-q8_0",
+          "name": "120b-a12b-q8_0",
+          "parameter_size": "120B",
+          "quantization": "Q8_0",
+          "size_bytes": 142807662592,
+          "size_formatted": "133GB",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "b8269ff2e3e0",
+          "updated_at": "1 month ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "kev",
       "name": "kev",
       "source": "ollama_library",
@@ -116687,7 +116849,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 64400,
+      "pulls_count": 65000,
       "tags_count": 16,
       "updated_at": "Oct 17, 2026 10:28 PM UTC",
       "updated_full_date": "Oct 17, 2026 10:28 PM UTC",
@@ -116924,168 +117086,6 @@
       "status": "active"
     },
     {
-      "id": "nemotron-3.5-super",
-      "name": "nemotron-3.5-super",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Nemotron 3.5 Super is NVIDIA’s vision-language model for coding, reasoning, tool use, and document understanding",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/nemotron-3.5-super",
-      "tags_page_url": "https://ollama.com/library/nemotron-3.5-super/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking",
-        "120b"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 64300,
-      "tags_count": 9,
-      "updated_at": "Oct 15, 2026 5:36 PM UTC",
-      "updated_full_date": "Oct 15, 2026 5:36 PM UTC",
-      "updated_date_key": 202610151736,
-      "is_cloud": false,
-      "default_tag": "nemotron-3.5-super:latest",
-      "variants": [
-        {
-          "tag": "nemotron-3.5-super:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 85899345920,
-          "size_formatted": "80GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "d84f81c512c4",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b",
-          "name": "120b",
-          "parameter_size": "120B",
-          "quantization": "Default",
-          "size_bytes": 85899345920,
-          "size_formatted": "80GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "d84f81c512c4",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b",
-          "name": "120b-a12b",
-          "parameter_size": "120B",
-          "quantization": "Default",
-          "size_bytes": 85899345920,
-          "size_formatted": "80GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "d84f81c512c4",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-bf16",
-          "name": "120b-a12b-bf16",
-          "parameter_size": "120B",
-          "quantization": "F16",
-          "size_bytes": 267361714176,
-          "size_formatted": "249GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "45c225544aa0",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-mlx-bf16",
-          "name": "120b-a12b-mlx-bf16",
-          "parameter_size": "120B",
-          "quantization": "F16",
-          "size_bytes": 267361714176,
-          "size_formatted": "249GB",
-          "context_length": 0,
-          "context_formatted": "",
-          "input_type": "Image",
-          "digest": "93aa29b11e26",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-mxfp8",
-          "name": "120b-a12b-mxfp8",
-          "parameter_size": "120B",
-          "quantization": "Default",
-          "size_bytes": 139586437120,
-          "size_formatted": "130GB",
-          "context_length": 0,
-          "context_formatted": "",
-          "input_type": "Image",
-          "digest": "dda000e80902",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-nvfp4",
-          "name": "120b-a12b-nvfp4",
-          "parameter_size": "120B",
-          "quantization": "Default",
-          "size_bytes": 85899345920,
-          "size_formatted": "80GB",
-          "context_length": 0,
-          "context_formatted": "",
-          "input_type": "Image",
-          "digest": "aba4cee1e75e",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-q4_K_M",
-          "name": "120b-a12b-q4_K_M",
-          "parameter_size": "120B",
-          "quantization": "Q4_K_M",
-          "size_bytes": 96636764160,
-          "size_formatted": "90GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "8a58f3e60082",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "nemotron-3.5-super:120b-a12b-q8_0",
-          "name": "120b-a12b-q8_0",
-          "parameter_size": "120B",
-          "quantization": "Q8_0",
-          "size_bytes": 142807662592,
-          "size_formatted": "133GB",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "b8269ff2e3e0",
-          "updated_at": "1 month ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
       "id": "laguna-xs.2",
       "name": "laguna-xs.2",
       "source": "ollama_library",
@@ -117107,7 +117107,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 62700,
+      "pulls_count": 63100,
       "tags_count": 7,
       "updated_at": "Jul 25, 2026 6:19 PM UTC",
       "updated_full_date": "Jul 25, 2026 6:19 PM UTC",
@@ -117242,7 +117242,7 @@
         "code": false,
         "embedding": true
       },
-      "pulls_count": 56300,
+      "pulls_count": 57700,
       "tags_count": 7,
       "updated_at": "Oct 16, 2026 4:16 PM UTC",
       "updated_full_date": "Oct 16, 2026 4:16 PM UTC",
@@ -117376,7 +117376,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 50700,
+      "pulls_count": 51400,
       "tags_count": 8,
       "updated_at": "Oct 13, 2026 12:39 AM UTC",
       "updated_full_date": "Oct 13, 2026 12:39 AM UTC",
@@ -117524,7 +117524,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 46700,
+      "pulls_count": 47200,
       "tags_count": 1,
       "updated_at": "Oct 6, 2026 1:00 PM UTC",
       "updated_full_date": "Oct 6, 2026 1:00 PM UTC",
@@ -117574,7 +117574,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 45300,
+      "pulls_count": 46000,
       "tags_count": 1,
       "updated_at": "Nov 4, 2026 4:00 PM UTC",
       "updated_full_date": "Nov 4, 2026 4:00 PM UTC",
@@ -117593,56 +117593,6 @@
           "context_formatted": "1M",
           "input_type": "Image",
           "digest": "6a8a963ce7d3",
-          "updated_at": "1 month ago",
-          "is_cloud": true
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
-      "id": "muse-spark-open",
-      "name": "muse-spark-open",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/muse-spark-open",
-      "tags_page_url": "https://ollama.com/library/muse-spark-open/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking",
-        "cloud"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 32600,
-      "tags_count": 1,
-      "updated_at": "Oct 15, 2026 9:00 AM UTC",
-      "updated_full_date": "Oct 15, 2026 9:00 AM UTC",
-      "updated_date_key": 202610150900,
-      "is_cloud": true,
-      "default_tag": "muse-spark-open:cloud",
-      "variants": [
-        {
-          "tag": "muse-spark-open:cloud",
-          "name": "cloud",
-          "parameter_size": "",
-          "quantization": "Cloud",
-          "size_bytes": 0,
-          "size_formatted": "High Usage",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "de22cf2fe991",
           "updated_at": "1 month ago",
           "is_cloud": true
         }
@@ -117676,7 +117626,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 32000,
+      "pulls_count": 34800,
       "tags_count": 18,
       "updated_at": "Dec 3, 2026 7:01 AM UTC",
       "updated_full_date": "Dec 3, 2026 7:01 AM UTC",
@@ -117695,7 +117645,7 @@
           "context_formatted": "128K",
           "input_type": "Image",
           "digest": "e1edb68ac54b",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117709,7 +117659,7 @@
           "context_formatted": "128K",
           "input_type": "Image",
           "digest": "e1edb68ac54b",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117723,7 +117673,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "2200e96dd555",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117779,7 +117729,7 @@
           "context_formatted": "128K",
           "input_type": "Image",
           "digest": "905b7443d11d",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117793,7 +117743,7 @@
           "context_formatted": "128K",
           "input_type": "Image",
           "digest": "a08adf230cf2",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117835,7 +117785,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "2200e96dd555",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117891,7 +117841,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "b222f051d275",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117905,7 +117855,7 @@
           "context_formatted": "256K",
           "input_type": "Image",
           "digest": "7c9577954411",
-          "updated_at": "6 days ago",
+          "updated_at": "1 week ago",
           "is_cloud": false
         },
         {
@@ -117941,6 +117891,189 @@
       "status": "active"
     },
     {
+      "id": "muse-spark-open",
+      "name": "muse-spark-open",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Muse Spark Open is a natively multimodal model with 816B total parameters (42B active) and a 1M-token context window. Built for coding and agentic work, it excels at long-horizon tasks, complex software engineering, and multi-step reasoning.",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/muse-spark-open",
+      "tags_page_url": "https://ollama.com/library/muse-spark-open/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "cloud"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 32900,
+      "tags_count": 1,
+      "updated_at": "Oct 15, 2026 9:00 AM UTC",
+      "updated_full_date": "Oct 15, 2026 9:00 AM UTC",
+      "updated_date_key": 202610150900,
+      "is_cloud": true,
+      "default_tag": "muse-spark-open:cloud",
+      "variants": [
+        {
+          "tag": "muse-spark-open:cloud",
+          "name": "cloud",
+          "parameter_size": "",
+          "quantization": "Cloud",
+          "size_bytes": 0,
+          "size_formatted": "High Usage",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "de22cf2fe991",
+          "updated_at": "1 month ago",
+          "is_cloud": true
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
+      "id": "molmo3",
+      "name": "molmo3",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+      "category": "Vision & Multimodal",
+      "page_url": "https://ollama.com/library/molmo3",
+      "tags_page_url": "https://ollama.com/library/molmo3/tags",
+      "badges": [
+        "vision",
+        "4b",
+        "8b"
+      ],
+      "capabilities": {
+        "think": false,
+        "vision": true,
+        "audio": false,
+        "tools": false,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 23300,
+      "tags_count": 7,
+      "updated_at": "Dec 3, 2026 8:55 PM UTC",
+      "updated_full_date": "Dec 3, 2026 8:55 PM UTC",
+      "updated_date_key": 202612032055,
+      "is_cloud": false,
+      "default_tag": "molmo3:latest",
+      "variants": [
+        {
+          "tag": "molmo3:latest",
+          "name": "latest",
+          "parameter_size": "",
+          "quantization": "Default",
+          "size_bytes": 4831838208,
+          "size_formatted": "4.5GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "feb3cea3e7fa",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:4b",
+          "name": "4b",
+          "parameter_size": "4B",
+          "quantization": "Default",
+          "size_bytes": 4831838208,
+          "size_formatted": "4.5GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "feb3cea3e7fa",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:8b",
+          "name": "8b",
+          "parameter_size": "8B",
+          "quantization": "Default",
+          "size_bytes": 7945689497,
+          "size_formatted": "7.4GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "9c37a5734599",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:4b-mlx-bf16",
+          "name": "4b-mlx-bf16",
+          "parameter_size": "4B",
+          "quantization": "F16",
+          "size_bytes": 10522669875,
+          "size_formatted": "9.8GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "a3470a5b8a15",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:4b-nvfp4",
+          "name": "4b-nvfp4",
+          "parameter_size": "4B",
+          "quantization": "Default",
+          "size_bytes": 4831838208,
+          "size_formatted": "4.5GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "feb3cea3e7fa",
+          "updated_at": "6 days ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:8b-mlx-bf16",
+          "name": "8b-mlx-bf16",
+          "parameter_size": "8B",
+          "quantization": "F16",
+          "size_bytes": 18253611008,
+          "size_formatted": "17GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "46a6348e5e06",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        },
+        {
+          "tag": "molmo3:8b-nvfp4",
+          "name": "8b-nvfp4",
+          "parameter_size": "8B",
+          "quantization": "Default",
+          "size_bytes": 7945689497,
+          "size_formatted": "7.4GB",
+          "context_length": 16384,
+          "context_formatted": "16K",
+          "input_type": "Image",
+          "digest": "9c37a5734599",
+          "updated_at": "1 week ago",
+          "is_cloud": false
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
       "id": "mimo-v2.6-flash",
       "name": "mimo-v2.6-flash",
       "source": "ollama_library",
@@ -117964,7 +118097,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 18900,
+      "pulls_count": 19300,
       "tags_count": 1,
       "updated_at": "Sep 22, 2026 4:00 PM UTC",
       "updated_full_date": "Sep 22, 2026 4:00 PM UTC",
@@ -118014,7 +118147,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 18100,
+      "pulls_count": 18600,
       "tags_count": 1,
       "updated_at": "Nov 12, 2026 5:00 PM UTC",
       "updated_full_date": "Nov 12, 2026 5:00 PM UTC",
@@ -118034,56 +118167,6 @@
           "input_type": "Image",
           "digest": "7eaf7c8880a5",
           "updated_at": "3 weeks ago",
-          "is_cloud": true
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
-      "id": "mimo-v2.6-pro",
-      "name": "mimo-v2.6-pro",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
-      "category": "Reasoning",
-      "page_url": "https://ollama.com/library/mimo-v2.6-pro",
-      "tags_page_url": "https://ollama.com/library/mimo-v2.6-pro/tags",
-      "badges": [
-        "vision",
-        "tools",
-        "thinking",
-        "cloud"
-      ],
-      "capabilities": {
-        "think": true,
-        "vision": true,
-        "audio": false,
-        "tools": true,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 17700,
-      "tags_count": 1,
-      "updated_at": "Sep 22, 2026 4:00 PM UTC",
-      "updated_full_date": "Sep 22, 2026 4:00 PM UTC",
-      "updated_date_key": 202609221600,
-      "is_cloud": true,
-      "default_tag": "mimo-v2.6-pro:cloud",
-      "variants": [
-        {
-          "tag": "mimo-v2.6-pro:cloud",
-          "name": "cloud",
-          "parameter_size": "",
-          "quantization": "Cloud",
-          "size_bytes": 0,
-          "size_formatted": "High Usage",
-          "context_length": 1048576,
-          "context_formatted": "1M",
-          "input_type": "Image",
-          "digest": "0bd0c0b5b680",
-          "updated_at": "2 months ago",
           "is_cloud": true
         }
       ],
@@ -118112,7 +118195,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 17100,
+      "pulls_count": 18400,
       "tags_count": 7,
       "updated_at": "Dec 2, 2026 3:25 PM UTC",
       "updated_full_date": "Dec 2, 2026 3:25 PM UTC",
@@ -118223,148 +118306,15 @@
       "status": "active"
     },
     {
-      "id": "molmo3",
-      "name": "molmo3",
+      "id": "mimo-v2.6-pro",
+      "name": "mimo-v2.6-pro",
       "source": "ollama_library",
       "is_official": true,
       "namespace": "library",
-      "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
-      "category": "Vision & Multimodal",
-      "page_url": "https://ollama.com/library/molmo3",
-      "tags_page_url": "https://ollama.com/library/molmo3/tags",
-      "badges": [
-        "vision",
-        "4b",
-        "8b"
-      ],
-      "capabilities": {
-        "think": false,
-        "vision": true,
-        "audio": false,
-        "tools": false,
-        "code": false,
-        "embedding": false
-      },
-      "pulls_count": 16700,
-      "tags_count": 7,
-      "updated_at": "Dec 3, 2026 8:55 PM UTC",
-      "updated_full_date": "Dec 3, 2026 8:55 PM UTC",
-      "updated_date_key": 202612032055,
-      "is_cloud": false,
-      "default_tag": "molmo3:latest",
-      "variants": [
-        {
-          "tag": "molmo3:latest",
-          "name": "latest",
-          "parameter_size": "",
-          "quantization": "Default",
-          "size_bytes": 4831838208,
-          "size_formatted": "4.5GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "feb3cea3e7fa",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:4b",
-          "name": "4b",
-          "parameter_size": "4B",
-          "quantization": "Default",
-          "size_bytes": 4831838208,
-          "size_formatted": "4.5GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "feb3cea3e7fa",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:8b",
-          "name": "8b",
-          "parameter_size": "8B",
-          "quantization": "Default",
-          "size_bytes": 7945689497,
-          "size_formatted": "7.4GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "9c37a5734599",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:4b-mlx-bf16",
-          "name": "4b-mlx-bf16",
-          "parameter_size": "4B",
-          "quantization": "F16",
-          "size_bytes": 10522669875,
-          "size_formatted": "9.8GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "a3470a5b8a15",
-          "updated_at": "6 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:4b-nvfp4",
-          "name": "4b-nvfp4",
-          "parameter_size": "4B",
-          "quantization": "Default",
-          "size_bytes": 4831838208,
-          "size_formatted": "4.5GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "feb3cea3e7fa",
-          "updated_at": "5 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:8b-mlx-bf16",
-          "name": "8b-mlx-bf16",
-          "parameter_size": "8B",
-          "quantization": "F16",
-          "size_bytes": 18253611008,
-          "size_formatted": "17GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "46a6348e5e06",
-          "updated_at": "6 days ago",
-          "is_cloud": false
-        },
-        {
-          "tag": "molmo3:8b-nvfp4",
-          "name": "8b-nvfp4",
-          "parameter_size": "8B",
-          "quantization": "Default",
-          "size_bytes": 7945689497,
-          "size_formatted": "7.4GB",
-          "context_length": 16384,
-          "context_formatted": "16K",
-          "input_type": "Image",
-          "digest": "9c37a5734599",
-          "updated_at": "6 days ago",
-          "is_cloud": false
-        }
-      ],
-      "is_deprecated": false,
-      "status": "active"
-    },
-    {
-      "id": "hy4",
-      "name": "hy4",
-      "source": "ollama_library",
-      "is_official": true,
-      "namespace": "library",
-      "description": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+      "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
       "category": "Reasoning",
-      "page_url": "https://ollama.com/library/hy4",
-      "tags_page_url": "https://ollama.com/library/hy4/tags",
+      "page_url": "https://ollama.com/library/mimo-v2.6-pro",
+      "tags_page_url": "https://ollama.com/library/mimo-v2.6-pro/tags",
       "badges": [
         "vision",
         "tools",
@@ -118379,16 +118329,16 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 11700,
+      "pulls_count": 18100,
       "tags_count": 1,
-      "updated_at": "Nov 19, 2026 11:00 PM UTC",
-      "updated_full_date": "Nov 19, 2026 11:00 PM UTC",
-      "updated_date_key": 202611192300,
+      "updated_at": "Sep 22, 2026 4:00 PM UTC",
+      "updated_full_date": "Sep 22, 2026 4:00 PM UTC",
+      "updated_date_key": 202609221600,
       "is_cloud": true,
-      "default_tag": "hy4:cloud",
+      "default_tag": "mimo-v2.6-pro:cloud",
       "variants": [
         {
-          "tag": "hy4:cloud",
+          "tag": "mimo-v2.6-pro:cloud",
           "name": "cloud",
           "parameter_size": "",
           "quantization": "Cloud",
@@ -118397,8 +118347,8 @@
           "context_length": 1048576,
           "context_formatted": "1M",
           "input_type": "Image",
-          "digest": "5001eb2a0176",
-          "updated_at": "2 weeks ago",
+          "digest": "0bd0c0b5b680",
+          "updated_at": "2 months ago",
           "is_cloud": true
         }
       ],
@@ -118429,7 +118379,7 @@
         "code": false,
         "embedding": false
       },
-      "pulls_count": 11500,
+      "pulls_count": 12300,
       "tags_count": 1,
       "updated_at": "Dec 1, 2026 4:00 PM UTC",
       "updated_full_date": "Dec 1, 2026 4:00 PM UTC",
@@ -118449,6 +118399,56 @@
           "input_type": "Image",
           "digest": "4b0e5f5d7538",
           "updated_at": "1 week ago",
+          "is_cloud": true
+        }
+      ],
+      "is_deprecated": false,
+      "status": "active"
+    },
+    {
+      "id": "hy4",
+      "name": "hy4",
+      "source": "ollama_library",
+      "is_official": true,
+      "namespace": "library",
+      "description": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+      "category": "Reasoning",
+      "page_url": "https://ollama.com/library/hy4",
+      "tags_page_url": "https://ollama.com/library/hy4/tags",
+      "badges": [
+        "vision",
+        "tools",
+        "thinking",
+        "cloud"
+      ],
+      "capabilities": {
+        "think": true,
+        "vision": true,
+        "audio": false,
+        "tools": true,
+        "code": false,
+        "embedding": false
+      },
+      "pulls_count": 12100,
+      "tags_count": 1,
+      "updated_at": "Nov 19, 2026 11:00 PM UTC",
+      "updated_full_date": "Nov 19, 2026 11:00 PM UTC",
+      "updated_date_key": 202611192300,
+      "is_cloud": true,
+      "default_tag": "hy4:cloud",
+      "variants": [
+        {
+          "tag": "hy4:cloud",
+          "name": "cloud",
+          "parameter_size": "",
+          "quantization": "Cloud",
+          "size_bytes": 0,
+          "size_formatted": "High Usage",
+          "context_length": 1048576,
+          "context_formatted": "1M",
+          "input_type": "Image",
+          "digest": "5001eb2a0176",
+          "updated_at": "2 weeks ago",
           "is_cloud": true
         }
       ],
