@@ -21,11 +21,11 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 489000,
+  "pulls_count": 511200,
   "tags_count": 5,
-  "updated_at": "Dec 4, 2026 10:58 PM UTC",
-  "updated_full_date": "Dec 4, 2026 10:58 PM UTC",
-  "updated_date_key": 202612042258,
+  "updated_at": "Dec 15, 2026 7:12 PM UTC",
+  "updated_full_date": "Dec 15, 2026 7:12 PM UTC",
+  "updated_date_key": 202612151912,
   "is_cloud": false,
   "default_tag": "inkling-2-mini:latest",
   "variants": [
@@ -39,8 +39,8 @@
       "context_length": 1048576,
       "context_formatted": "1M",
       "input_type": "Image",
-      "digest": "6a6349e358df",
-      "updated_at": "2 weeks ago",
+      "digest": "db8beafa411a",
+      "updated_at": "7 hours ago",
       "is_cloud": false
     },
     {
@@ -53,8 +53,8 @@
       "context_length": 1048576,
       "context_formatted": "1M",
       "input_type": "Image",
-      "digest": "6a6349e358df",
-      "updated_at": "2 weeks ago",
+      "digest": "db8beafa411a",
+      "updated_at": "7 hours ago",
       "is_cloud": false
     },
     {

@@ -22,28 +22,14 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 354400,
-  "tags_count": 6,
+  "pulls_count": 369300,
+  "tags_count": 5,
   "updated_at": "Dec 14, 2026 10:02 PM UTC",
   "updated_full_date": "Dec 14, 2026 10:02 PM UTC",
   "updated_date_key": 202612142202,
   "is_cloud": true,
-  "default_tag": "deepseek-v4.1-flash:latest",
+  "default_tag": "deepseek-v4.1-flash:cloud",
   "variants": [
-    {
-      "tag": "deepseek-v4.1-flash:latest",
-      "name": "latest",
-      "parameter_size": "",
-      "quantization": "Default",
-      "size_bytes": 548682072064,
-      "size_formatted": "511GB",
-      "context_length": 1048576,
-      "context_formatted": "1M",
-      "input_type": "Image",
-      "digest": "4b44b876d437",
-      "updated_at": "3 hours ago",
-      "is_cloud": false
-    },
     {
       "tag": "deepseek-v4.1-flash:cloud",
       "name": "cloud",
@@ -69,7 +55,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "e87cc371fe0b",
-      "updated_at": "3 days ago",
+      "updated_at": "4 days ago",
       "is_cloud": false
     },
     {
@@ -83,7 +69,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "4b44b876d437",
-      "updated_at": "3 hours ago",
+      "updated_at": "",
       "is_cloud": false
     },
     {
@@ -97,7 +83,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "567966df89fe",
-      "updated_at": "1 month ago",
+      "updated_at": "2 months ago",
       "is_cloud": true
     },
     {
@@ -111,7 +97,7 @@
       "context_formatted": "1M",
       "input_type": "Image",
       "digest": "9262fa88970e",
-      "updated_at": "10 hours ago",
+      "updated_at": "",
       "is_cloud": true
     }
   ],
