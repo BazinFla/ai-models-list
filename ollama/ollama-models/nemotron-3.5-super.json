@@ -12,6 +12,7 @@
     "vision",
     "tools",
     "thinking",
+    "cloud",
     "120b"
   ],
   "capabilities": {
@@ -22,12 +23,12 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 87700,
-  "tags_count": 9,
-  "updated_at": "Oct 15, 2026 5:36 PM UTC",
-  "updated_full_date": "Oct 15, 2026 5:36 PM UTC",
-  "updated_date_key": 202610151736,
-  "is_cloud": false,
+  "pulls_count": 88800,
+  "tags_count": 10,
+  "updated_at": "Dec 21, 2026 5:00 PM UTC",
+  "updated_full_date": "Dec 21, 2026 5:00 PM UTC",
+  "updated_date_key": 202612211700,
+  "is_cloud": true,
   "default_tag": "nemotron-3.5-super:latest",
   "variants": [
     {
@@ -43,6 +44,20 @@
       "digest": "d84f81c512c4",
       "updated_at": "2 months ago",
       "is_cloud": false
+    },
+    {
+      "tag": "nemotron-3.5-super:cloud",
+      "name": "cloud",
+      "parameter_size": "",
+      "quantization": "Cloud",
+      "size_bytes": 0,
+      "size_formatted": "Medium Usage",
+      "context_length": 262144,
+      "context_formatted": "256K",
+      "input_type": "Image",
+      "digest": "e9855c959ce0",
+      "updated_at": "2 days ago",
+      "is_cloud": true
     },
     {
       "tag": "nemotron-3.5-super:120b",

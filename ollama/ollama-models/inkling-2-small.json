@@ -22,28 +22,14 @@
     "code": false,
     "embedding": false
   },
-  "pulls_count": 33700,
-  "tags_count": 5,
+  "pulls_count": 34300,
+  "tags_count": 4,
   "updated_at": "Dec 19, 2026 12:26 AM UTC",
   "updated_full_date": "Dec 19, 2026 12:26 AM UTC",
   "updated_date_key": 202612190026,
   "is_cloud": true,
-  "default_tag": "inkling-2-small:latest",
+  "default_tag": "inkling-2-small:cloud",
   "variants": [
-    {
-      "tag": "inkling-2-small:latest",
-      "name": "latest",
-      "parameter_size": "",
-      "quantization": "Default",
-      "size_bytes": 423054278656,
-      "size_formatted": "394GB",
-      "context_length": 1048576,
-      "context_formatted": "1M",
-      "input_type": "Image",
-      "digest": "bdd041698a3c",
-      "updated_at": "4 days ago",
-      "is_cloud": false
-    },
     {
       "tag": "inkling-2-small:cloud",
       "name": "cloud",
